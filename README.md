@@ -1,6 +1,8 @@
 # Novelty Search - Java Library
 
 A lightweight, efficient Java implementation of the Novelty Search algorithm for evolutionary computation and genetic algorithms.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Java](https://img.shields.io/badge/Java-8%2B-blue.svg)](https://www.java.com)
 
 ## About
 
