@@ -307,5 +307,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Acknowledgments
 
 - Based on the original Novelty Search algorithm by Joel Lehman and Kenneth O. Stanley
-- Inspired by the philosophy of open-ended evolution
 - Thanks to the evolutionary computation community
