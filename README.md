@@ -30,7 +30,7 @@ Novelty Search is a revolutionary approach to evolutionary algorithms that rewar
 
 ### Download JAR
 
-1. Download `novelty-search.jar` from the releases page
+1. Download `novelty-search.jar`
 2. Add to your project's classpath
 
 ### Manual Addition
